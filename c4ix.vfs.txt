@@ -1,0 +1,4 @@
+# pdpmake (ports/pdpmake): /bin/make, POSIX make with upstream's extensions
+# (ifeq, :=, include, $^ ...), and /bin/pdpmake, the same program
+make: c4ix-pdpmake.c4r
+pdpmake: ilink(/bin/make)
